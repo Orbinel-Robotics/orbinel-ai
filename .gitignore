@@ -17,6 +17,5 @@ datasets/
 outputs/
 # local tools
 .DS_Store
-ruvector.db
-.claude-flow/
 .env
+*.db

@@ -10,7 +10,7 @@ AI for **Kheiron**, the 6-axis desktop robot arm by Orbinel Robotics: computer v
 | `voice/` | Speech recognition and spoken commands mapped to robot actions | empty |
 | `lerobot/` | Kheiron plugin for [LeRobot](https://github.com/huggingface/lerobot) (teleoperation, datasets, policies) | draft, never run on hardware |
 
-Related projects: the robot itself (hardware and firmware) and the Orbinel software (Motion simulator, Studio editor). Links will be added when they are published.
+Related projects: [kheiron](https://github.com/Orbinel-Robotics/kheiron) (the robot: hardware and firmware) and [orbinel-software](https://github.com/Orbinel-Robotics/orbinel-software) (Motion simulator, Studio editor).
 
 ## Rules for this repository
 - **Python 3.12+.** One `pyproject.toml` per package.
