@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+# models and datasets live on the Hugging Face Hub, not in git
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+data/
+datasets/
+outputs/
+# local tools
+.DS_Store
+ruvector.db
+.claude-flow/
+.env

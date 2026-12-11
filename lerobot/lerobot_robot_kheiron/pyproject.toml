@@ -1,0 +1,10 @@
+[project]
+name = "lerobot_robot_kheiron"
+version = "0.0.1"
+description = "Kheiron (Orbinel Robotics) per LeRobot. BOZZA, mai provata su hardware."
+requires-python = ">=3.12"
+dependencies = ["lerobot[feetech]==0.6.2"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
